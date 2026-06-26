@@ -4,49 +4,49 @@
 
 export const Colors = {
   // Backgrounds
-  background: '#0A0F1E',
-  card: '#131929',
-  cardElevated: '#1A2235',
-  border: '#1E2D45',
-  borderLight: '#2A3F5F',
+  background: '#F8FAFC', // light gray background
+  card: '#FFFFFF', // white cards
+  cardElevated: '#F1F5F9', // slightly off-white for elevation
+  border: '#E2E8F0', // light border
+  borderLight: '#CBD5E1', // slightly darker border
 
   // Accents
   accent: '#00D4AA',
   accentDark: '#00A882',
   accentGlow: 'rgba(0, 212, 170, 0.15)',
-  gold: '#FFD700',
-  goldDark: '#E6C200',
-  goldGlow: 'rgba(255, 215, 0, 0.15)',
+  gold: '#F59E0B', // darker gold for light theme
+  goldDark: '#D97706',
+  goldGlow: 'rgba(245, 158, 11, 0.15)',
 
   // Rating Colors
-  good: '#22C55E',
-  goodBg: 'rgba(34, 197, 94, 0.15)',
-  okay: '#F59E0B',
-  okayBg: 'rgba(245, 158, 11, 0.15)',
-  ugly: '#EF4444',
-  uglyBg: 'rgba(239, 68, 68, 0.15)',
+  good: '#16A34A', // slightly darker green for contrast
+  goodBg: 'rgba(22, 163, 74, 0.15)',
+  okay: '#D97706', // darker amber
+  okayBg: 'rgba(217, 119, 6, 0.15)',
+  ugly: '#DC2626', // darker red
+  uglyBg: 'rgba(220, 38, 38, 0.15)',
 
   // Text
-  textPrimary: '#F8FAFC',
-  textSecondary: '#94A3B8',
-  textMuted: '#475569',
-  textAccent: '#00D4AA',
+  textPrimary: '#0F172A', // dark text
+  textSecondary: '#475569', // gray text
+  textMuted: '#64748B', // lighter gray text
+  textAccent: '#00A882',
 
   // Target Diagram
   targetCenter: '#00D4AA',
   targetRing1: '#22C55E',
   targetRing2: '#F59E0B',
   targetRing3: '#EF4444',
-  targetZoneHover: 'rgba(0, 212, 170, 0.3)',
-  targetZoneSelected: 'rgba(0, 212, 170, 0.5)',
+  targetZoneHover: 'rgba(0, 212, 170, 0.15)',
+  targetZoneSelected: 'rgba(0, 212, 170, 0.3)',
 
   // Navigation
   stepActive: '#00D4AA',
-  stepInactive: '#1E2D45',
+  stepInactive: '#E2E8F0', // light gray
   stepDone: '#00A882',
 
   // Overlay
-  overlay: 'rgba(0,0,0,0.6)',
+  overlay: 'rgba(0,0,0,0.3)',
   white: '#FFFFFF',
   transparent: 'transparent',
 };

@@ -42,16 +42,26 @@ export interface DuringShot {
 export interface ShotOutcome {
   outcomeDirection: Direction | null;
   ring: Ring | null;
+  impactPoint?: { x: number; y: number };
+}
+
+export interface Student {
+  id: string;
+  name: string;
+  avatarUri: string;
 }
 
 // ── Full Session ───────────────────────────────
 export interface PracticeSession {
-  id: string;
+  id: string; // The unique ID for this specific shot
+  sessionId: string; // The ID grouping multiple shots into one practice session
+  studentId: string; // Links this shot to a specific student
   timestamp: string;
   shotIntention: ShotIntention;
   preShotRoutine: PreShotRoutine;
   duringShot: DuringShot;
   shotOutcome: ShotOutcome;
+  sessionNumber?: number; // Optional session counter
 }
 
 // ── Analytics ─────────────────────────────────
@@ -72,11 +82,14 @@ export interface SessionAnalytics {
 
 // ── Navigation ─────────────────────────────────
 export type RootStackParamList = {
+  Profile: undefined; // Coach Dashboard
+  CoachProfile: undefined;
+  AddStudent: undefined;
+  StudentProfile: { studentId: string };
   Screen1: undefined;
   Screen2: undefined;
   Screen3: undefined;
   Screen4: undefined;
-  Results: undefined;
-  History: undefined;
+  History?: { studentId?: string };
   SessionDetail: { session: PracticeSession };
 };

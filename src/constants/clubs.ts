@@ -3,19 +3,27 @@
 // ─────────────────────────────────────────────
 import { Rating, Direction } from '../types';
 
-export const CLUBS = [
-  'Driver',
-  '3 Wood',
-  '5 Wood',
-  'Hybrid',
-  '4 Iron',
-  '5 Iron',
-  '6 Iron',
-  '7 Iron',
-  '8 Iron',
-  '9 Iron',
-  'Pitching Wedge',
-  'Sand Wedge',
+export const CLUB_CATEGORIES = [
+  {
+    name: 'Woods',
+    clubs: ['Driver (1-Wood)', '3-Wood', '5-Wood', '7-Wood']
+  },
+  {
+    name: 'Hybrids',
+    clubs: ['2-Hybrid', '3-Hybrid', '4-Hybrid', '5-Hybrid']
+  },
+  {
+    name: 'Irons',
+    clubs: ['3-Iron', '4-Iron', '5-Iron', '6-Iron', '7-Iron', '8-Iron', '9-Iron']
+  },
+  {
+    name: 'Wedges',
+    clubs: ['Pitching Wedge (PW)', 'Gap Wedge (GW/AW)', 'Sand Wedge (SW)', 'Lob Wedge (LW)']
+  },
+  {
+    name: 'Putter',
+    clubs: ['Putter']
+  }
 ];
 
 export const RATINGS: Rating[] = ['Good', 'Okay', 'Ugly'];
@@ -55,4 +63,6 @@ export const RING_SCORE: Record<number, number> = {
 export const STORAGE_KEYS = {
   SESSIONS: '@golf_tracker_sessions',
   DRAFT: '@golf_tracker_draft',
+  PROFILE: '@golf_tracker_profile',
+  STUDENTS: '@golf_tracker_students',
 };
